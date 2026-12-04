@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ผลงาน | ลัลนา ฉิมมา Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif}</style></head>
+<body data-page="projects" class="bg-gradient-to-b from-pink-50 to-teal-50 text-slate-700 min-h-screen flex flex-col">
+<header class="sticky top-0 z-40 bg-white/90 backdrop-blur shadow-sm"><div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+<a href="index.html" class="font-bold text-lg text-pink-500">ลัลนา ฉิมมา <span class="text-teal-400">Portfolio</span></a>
+<button onclick="document.getElementById('menu').classList.toggle('hidden')" class="md:hidden text-2xl text-pink-500" aria-label="เมนู">☰</button>
+<ul id="menu" class="hidden md:flex gap-2 ml-auto absolute md:static top-14 right-0 left-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 shadow md:shadow-none">
+<li><a href="index.html" class="block px-4 py-2 rounded-full text-sm text-slate-600 hover:bg-teal-100">หน้าแรก</a></li>
+<li><a href="about.html" class="block px-4 py-2 rounded-full text-sm text-slate-600 hover:bg-teal-100">เกี่ยวกับฉัน</a></li>
+<li><a href="projects.html" class="block px-4 py-2 rounded-full text-sm bg-pink-300 text-white">ผลงาน</a></li>
+<li><a href="activities.html" class="block px-4 py-2 rounded-full text-sm text-slate-600 hover:bg-teal-100">กิจกรรม/เกียรติบัตร</a></li>
+<li><a href="contact.html" class="block px-4 py-2 rounded-full text-sm text-slate-600 hover:bg-teal-100">ติดต่อ</a></li>
+</ul></div></header>
+<main class="flex-1 max-w-6xl w-full mx-auto px-4 py-10">
+<h1 class="text-3xl font-bold text-pink-500">ผลงานและโครงงาน</h1>
+<div class="flex gap-2 my-6 flex-wrap">
+<button data-filter="all" class="px-5 py-2 rounded-full bg-pink-300 text-white">ทั้งหมด</button>
+<button data-filter="วิชาการ" class="px-5 py-2 rounded-full bg-white shadow">วิชาการ</button>
+<button data-filter="กิจกรรม/สร้างสรรค์" class="px-5 py-2 rounded-full bg-white shadow">กิจกรรม/สร้างสรรค์</button></div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="card bg-white rounded-2xl overflow-hidden shadow" data-cat="วิชาการ" data-title="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม" data-detail="รายละเอียดตัวอย่างของ โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม: แนวคิด วิธีดำเนินงาน ผลลัพธ์ และสิ่งที่ได้เรียนรู้ (แก้ไขเป็นข้อมูลจริง)">
+<!-- เปลี่ยนเป็น: images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80" alt="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม" class="w-full aspect-video object-cover">
+<div class="p-4"><span class="text-xs bg-teal-100 text-teal-700 px-2 py-1 rounded-full">วิชาการ</span><h3 class="font-semibold mt-2">โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม</h3><button data-modal class="mt-3 px-4 py-2 rounded-full bg-pink-200 text-pink-700 text-sm hover:bg-pink-300">ดูรายละเอียด</button></div></div>
+<div class="card bg-white rounded-2xl overflow-hidden shadow" data-cat="วิชาการ" data-title="รายงานวิจัยภาษาไทยเชิงวิเคราะห์" data-detail="รายละเอียดตัวอย่างของ รายงานวิจัยภาษาไทยเชิงวิเคราะห์: แนวคิด วิธีดำเนินงาน ผลลัพธ์ และสิ่งที่ได้เรียนรู้ (แก้ไขเป็นข้อมูลจริง)">
+<!-- เปลี่ยนเป็น: images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80" alt="รายงานวิจัยภาษาไทยเชิงวิเคราะห์" class="w-full aspect-video object-cover">
+<div class="p-4"><span class="text-xs bg-teal-100 text-teal-700 px-2 py-1 rounded-full">วิชาการ</span><h3 class="font-semibold mt-2">รายงานวิจัยภาษาไทยเชิงวิเคราะห์</h3><button data-modal class="mt-3 px-4 py-2 rounded-full bg-pink-200 text-pink-700 text-sm hover:bg-pink-300">ดูรายละเอียด</button></div></div>
+<div class="card bg-white rounded-2xl overflow-hidden shadow" data-cat="วิชาการ" data-title="เว็บแอปจัดการเวลาอ่านหนังสือ" data-detail="รายละเอียดตัวอย่างของ เว็บแอปจัดการเวลาอ่านหนังสือ: แนวคิด วิธีดำเนินงาน ผลลัพธ์ และสิ่งที่ได้เรียนรู้ (แก้ไขเป็นข้อมูลจริง)">
+<!-- เปลี่ยนเป็น: images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80" alt="เว็บแอปจัดการเวลาอ่านหนังสือ" class="w-full aspect-video object-cover">
+<div class="p-4"><span class="text-xs bg-teal-100 text-teal-700 px-2 py-1 rounded-full">วิชาการ</span><h3 class="font-semibold mt-2">เว็บแอปจัดการเวลาอ่านหนังสือ</h3><button data-modal class="mt-3 px-4 py-2 rounded-full bg-pink-200 text-pink-700 text-sm hover:bg-pink-300">ดูรายละเอียด</button></div></div>
+<div class="card bg-white rounded-2xl overflow-hidden shadow" data-cat="กิจกรรม/สร้างสรรค์" data-title="โครงการจิตอาสาพัฒนาชุมชน" data-detail="รายละเอียดตัวอย่างของ โครงการจิตอาสาพัฒนาชุมชน: แนวคิด วิธีดำเนินงาน ผลลัพธ์ และสิ่งที่ได้เรียนรู้ (แก้ไขเป็นข้อมูลจริง)">
+<!-- เปลี่ยนเป็น: images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800&q=80" alt="โครงการจิตอาสาพัฒนาชุมชน" class="w-full aspect-video object-cover">
+<div class="p-4"><span class="text-xs bg-teal-100 text-teal-700 px-2 py-1 rounded-full">กิจกรรม/สร้างสรรค์</span><h3 class="font-semibold mt-2">โครงการจิตอาสาพัฒนาชุมชน</h3><button data-modal class="mt-3 px-4 py-2 rounded-full bg-pink-200 text-pink-700 text-sm hover:bg-pink-300">ดูรายละเอียด</button></div></div>
+<div class="card bg-white rounded-2xl overflow-hidden shadow" data-cat="วิชาการ" data-title="โครงงานคณิตศาสตร์เชิงประยุกต์" data-detail="รายละเอียดตัวอย่างของ โครงงานคณิตศาสตร์เชิงประยุกต์: แนวคิด วิธีดำเนินงาน ผลลัพธ์ และสิ่งที่ได้เรียนรู้ (แก้ไขเป็นข้อมูลจริง)">
+<!-- เปลี่ยนเป็น: images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?w=800&q=80" alt="โครงงานคณิตศาสตร์เชิงประยุกต์" class="w-full aspect-video object-cover">
+<div class="p-4"><span class="text-xs bg-teal-100 text-teal-700 px-2 py-1 rounded-full">วิชาการ</span><h3 class="font-semibold mt-2">โครงงานคณิตศาสตร์เชิงประยุกต์</h3><button data-modal class="mt-3 px-4 py-2 rounded-full bg-pink-200 text-pink-700 text-sm hover:bg-pink-300">ดูรายละเอียด</button></div></div>
+<div class="card bg-white rounded-2xl overflow-hidden shadow" data-cat="กิจกรรม/สร้างสรรค์" data-title="สื่อสร้างสรรค์รณรงค์รักษ์โลก" data-detail="รายละเอียดตัวอย่างของ สื่อสร้างสรรค์รณรงค์รักษ์โลก: แนวคิด วิธีดำเนินงาน ผลลัพธ์ และสิ่งที่ได้เรียนรู้ (แก้ไขเป็นข้อมูลจริง)">
+<!-- เปลี่ยนเป็น: images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80" alt="สื่อสร้างสรรค์รณรงค์รักษ์โลก" class="w-full aspect-video object-cover">
+<div class="p-4"><span class="text-xs bg-teal-100 text-teal-700 px-2 py-1 rounded-full">กิจกรรม/สร้างสรรค์</span><h3 class="font-semibold mt-2">สื่อสร้างสรรค์รณรงค์รักษ์โลก</h3><button data-modal class="mt-3 px-4 py-2 rounded-full bg-pink-200 text-pink-700 text-sm hover:bg-pink-300">ดูรายละเอียด</button></div></div>
+</div>
+</main><footer class="bg-white/70 mt-10"><div class="max-w-6xl mx-auto px-4 py-8 text-center text-sm text-slate-500"><p class="font-semibold text-pink-500">นางสาวลัลนา ฉิมมา · โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p><p class="mt-1">Student Portfolio สำหรับ TCAS รอบ Portfolio · © 2026</p></div></footer><script src="js/main.js"></script></body></html>
